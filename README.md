@@ -2,6 +2,16 @@
 
 This repository contains milestone-stage work for an individual Final Year Project on the relationship between the internal research behaviour of LLM trading agents and their downstream financial decisions and market outcomes.
 
+## Start here
+
+| If you want to... | Open |
+|---|---|
+| Understand the project status and contribution | [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md) |
+| Reproduce the Colab calibration | [`notebooks/TradingAgents_Research_Pipeline_V4_Clean.ipynb`](notebooks/TradingAgents_Research_Pipeline_V4_Clean.ipynb) |
+| Check the protocol and information boundary | [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) |
+| Interpret the reported metrics | [`docs/METRICS.md`](docs/METRICS.md) |
+| Inspect retained pilot evidence | [`results/legacy_aapl_pilot/`](results/legacy_aapl_pilot/) |
+
 ## Research question
 
 The project asks whether observable agent behaviours - including evidence use, disagreement, unsupported claims, decision completeness, consistency and cost - are associated with better subsequent market decisions. The intended final evaluation will connect these process measures to point-in-time market outcomes such as forward returns, directional accuracy, drawdown and performance relative to simple baselines.
@@ -72,6 +82,8 @@ The remaining research task is to implement the explicit behaviour-to-market lin
 - process quality versus performance after transaction costs and relative to simple baselines.
 
 This will use fixed historical information sets, timestamp audits, repeated trials and simple market baselines. Portfolio performance will remain secondary to validity, attribution and failure analysis.
+
+The repository is intentionally structured as a milestone archive rather than a claim of a finished benchmark. The next contribution should add a point-in-time decision-to-outcome table and a prespecified analysis script before any market-alignment claim is made.
 
 ## Limitations
 

@@ -1,0 +1,9 @@
+arm,repeat,manager_mode,snapshot_id,status,manifest_path,metrics_path
+evidence_first,1,anonymous,AAPL_2026-07-13,complete,evidence_first/r01/anonymous/run_manifest.json,evidence_first/r01/anonymous/metrics.json
+evidence_first,1,labeled,AAPL_2026-07-13,complete,evidence_first/r01/labeled/run_manifest.json,evidence_first/r01/labeled/metrics.json
+independent,1,anonymous,AAPL_2026-07-13,complete,independent/r01/anonymous/run_manifest.json,independent/r01/anonymous/metrics.json
+independent,1,labeled,AAPL_2026-07-13,complete,independent/r01/labeled/run_manifest.json,independent/r01/labeled/metrics.json
+role_stance,1,anonymous,AAPL_2026-07-13,complete,role_stance/r01/anonymous/run_manifest.json,role_stance/r01/anonymous/metrics.json
+role_stance,1,labeled,AAPL_2026-07-13,complete,role_stance/r01/labeled/run_manifest.json,role_stance/r01/labeled/metrics.json
+stance_anonymous,1,anonymous,AAPL_2026-07-13,complete,stance_anonymous/r01/anonymous/run_manifest.json,stance_anonymous/r01/anonymous/metrics.json
+stance_anonymous,1,labeled,AAPL_2026-07-13,complete,stance_anonymous/r01/labeled/run_manifest.json,stance_anonymous/r01/labeled/metrics.json
