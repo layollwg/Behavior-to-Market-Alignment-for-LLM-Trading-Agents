@@ -1,0 +1,30 @@
+{
+  "provider": "deepseek",
+  "research_model": "deepseek-v4-flash",
+  "manager_model": "deepseek-v4-pro",
+  "judge_model": "deepseek-v4-pro",
+  "backend_url": null,
+  "temperature": 0.0,
+  "max_retries": 2,
+  "output_language": "Chinese",
+  "arms": [
+    "role_stance",
+    "stance_anonymous",
+    "evidence_first",
+    "independent"
+  ],
+  "manager_modes": [
+    "anonymous",
+    "labeled"
+  ],
+  "repeats": 1,
+  "debate_rounds": 1,
+  "seed": 20260722,
+  "max_report_chars": 30000,
+  "evidence_items_min": 12,
+  "evidence_items_max": 30,
+  "overwrite": false,
+  "mock": false,
+  "run_trader": true,
+  "run_quality_judge": true
+}

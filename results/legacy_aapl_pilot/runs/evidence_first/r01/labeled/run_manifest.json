@@ -1,0 +1,10 @@
+{
+  "snapshot_id": "AAPL_2026-07-13",
+  "arm": "evidence_first",
+  "repeat": 1,
+  "manager_mode": "labeled",
+  "research_hash_A": "06e6bba3ca6c3dfaa9db7d35e4ce4765761143c0bb727953d68fa2026163d845",
+  "research_hash_B": "5405c4e18f9b20353b24349e8202785d0f8a09eb2d8aa0af1c9dddca7408a929",
+  "evidence_hash": "7f3a28e233375732c136f8a41ffe5619f2b85beff33f4a198ee9bfc1bab7f048",
+  "status": "complete"
+}

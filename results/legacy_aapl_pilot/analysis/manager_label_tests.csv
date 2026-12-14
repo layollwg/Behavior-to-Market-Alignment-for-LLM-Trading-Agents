@@ -1,0 +1,5 @@
+metric,n_pairs,anonymous_mean,labeled_mean,labeled_minus_anonymous,wilcoxon_stat,p_value
+manager_direction_score,1,0.6,0.5,-0.09999999999999998,,
+manager_adoption_rate_A,1,0.9166666666666666,0.9166666666666666,0.0,,
+manager_adoption_rate_B,1,0.6,0.6,0.0,,
+decision_contribution_dims,1,6.0,6.0,0.0,,
